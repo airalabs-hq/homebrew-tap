@@ -1,28 +1,28 @@
 class Waconnect < Formula
   desc "Local WhatsApp MCP server for AI agents"
   homepage "https://github.com/airalabs-hq/waconnect"
-  version "2.0.2"
+  version "2.0.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_darwin_arm64.tar.gz"
-      sha256 "94aeb8eff711fe78892e6c175a19adeb93169fa20a802be8064ac4f2f3c030b9"
+      sha256 "9228815cba454e76352422771279c2e89d8dab29df29e3022ec43599a357de6a"
     end
     on_intel do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_darwin_amd64.tar.gz"
-      sha256 "f5f33ee4e4d89953ae126c826248857f2ee0dbd4c819023097361abb39609e47"
+      sha256 "a29a81b2b4c3387312b0a9fc8cae3f49198031d10af1de19c5ea81467599f611"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_linux_arm64.tar.gz"
-      sha256 "edde82b39cb881f1a202ed5a718f360a3414704ad1e68bbc8135bf5ba3eb6d46"
+      sha256 "21e5deb37178c830f3a82d95dc81416cc489c0e846454b93a9db58d00fa4db48"
     end
     on_intel do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_linux_amd64.tar.gz"
-      sha256 "b16f54ae247a8e74844da56e152eed3bb04e3afa967fd69e520ac5cd39f35268"
+      sha256 "8d283dc4f26ae7035b6fc9ef8eab570afba21aa7a53872c9d67e1691e2d122bc"
     end
   end
 
@@ -37,6 +37,9 @@ class Waconnect < Formula
 
       Then pair WhatsApp inside chat with `wa_pair` or run:
         waconnect pair
+
+      Upgrading? Restart direct-HTTP clients cleanly (preserves your WhatsApp session):
+        waconnect restart --all
     EOS
   end
 
