@@ -1,28 +1,28 @@
 class Waconnect < Formula
   desc "Local WhatsApp MCP server for AI agents"
   homepage "https://github.com/airalabs-hq/waconnect"
-  version "2.0.1"
+  version "2.0.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_darwin_arm64.tar.gz"
-      sha256 "0ce1cba9fc1c8b054dfa04a814ae31277f5dcc136aa522d00d7cda000aeed4f9"
+      sha256 "94aeb8eff711fe78892e6c175a19adeb93169fa20a802be8064ac4f2f3c030b9"
     end
     on_intel do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_darwin_amd64.tar.gz"
-      sha256 "cb61e600a8d11ca862c2ef44d225b70c7487411ff2f3e70d3c7a78e8a1c30c67"
+      sha256 "f5f33ee4e4d89953ae126c826248857f2ee0dbd4c819023097361abb39609e47"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_linux_arm64.tar.gz"
-      sha256 "74c4d04ed394ee7d8b00adc25f9f5ab6f0b94a8081571fc9342d929bfb9f0972"
+      sha256 "edde82b39cb881f1a202ed5a718f360a3414704ad1e68bbc8135bf5ba3eb6d46"
     end
     on_intel do
       url "https://github.com/airalabs-hq/waconnect/releases/download/v#{version}/waconnect_linux_amd64.tar.gz"
-      sha256 "433016c84671b24c42c81128f2d800ef017042de2257a64a393a4f503bb5567b"
+      sha256 "b16f54ae247a8e74844da56e152eed3bb04e3afa967fd69e520ac5cd39f35268"
     end
   end
 
